@@ -1,4 +1,4 @@
-五種層級### 
+### 5 level
 Log.Debug("A");
 Log.Info("A");
 Log.Warning("A");
